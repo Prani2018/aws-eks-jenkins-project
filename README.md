@@ -1,4 +1,7 @@
+Testing this file after updating the text
+
 terraform/ folder
+
 Contains all your Terraform code to provision the EKS cluster and supporting infrastructure.
 
 🔸 k8s/ folder
