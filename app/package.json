@@ -1,0 +1,16 @@
+{
+  "name": "sample-k8s-app",
+  "version": "1.0.0",
+  "description": "Sample Node.js application for Kubernetes",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "helmet": "^7.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

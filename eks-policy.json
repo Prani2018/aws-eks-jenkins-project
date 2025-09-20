@@ -1,0 +1,23 @@
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Effect": "Allow",
+            "Action": [
+                "eks:*",
+                "iam:*",
+                "ec2:*",
+                "autoscaling:*",
+                "logs:*",
+                "s3:*",
+                "ecr:*",
+                "ssm:*",
+                "kms:*",
+                "elasticloadbalancing:*",
+                "route53:*",
+                "cloudformation:*"
+            ],
+            "Resource": "*"
+        }
+    ]
+}

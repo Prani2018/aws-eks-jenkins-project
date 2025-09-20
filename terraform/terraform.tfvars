@@ -1,0 +1,5 @@
+aws_region    = "us-west-2"
+cluster_name  = "my-eks-cluster"
+environment   = "production"
+app_name      = "nodejs-app"
+github_repo   = "Prani2018/aws-eks-jenkins-project"
