@@ -1,6 +1,6 @@
 Testing this file after updating the text
 
-terraform/ folder
+terraform/ folder --> This is the main folder
 
 Contains all your Terraform code to provision the EKS cluster and supporting infrastructure.
 
